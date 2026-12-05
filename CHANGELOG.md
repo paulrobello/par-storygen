@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Fresh Gemini narration uses Gemini 3.8 Flash-Lite TTS through `par-cli-tts` 0.7.1. Existing cached narration is unchanged.
+
 ## [0.5.4] - 2026-11-20
 
 <!-- 2026-07-16 audit remediation (SEC-101..107, ARC-101..116, QA-001..019, DOC-001..015) -->

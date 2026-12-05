@@ -1682,7 +1682,7 @@ wheels = [
 
 [[package]]
 name = "par-cli-tts"
-version = "0.7.0"
+version = "0.7.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "elevenlabs" },
@@ -1696,9 +1696,9 @@ dependencies = [
     { name = "soundfile" },
     { name = "typer" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/aa/55/9d17a3fcad12c6c6e9e7bd67874aee6146dbc0526feb6ebcc6d9aac776b8/par_cli_tts-0.7.0.tar.gz", hash = "sha256:6e093dd1203c847c0148c57a8589472f90d9c1d16aa8cc9666e6472db5aa5d9e", size = 108973, upload-time = "2026-11-20T17:30:52.229Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/31/b0/f3fb1cd4aef3af523c60e8ed7177c6fe00646ccf15986925a07809c8d405/par_cli_tts-0.7.1.tar.gz", hash = "sha256:af1681df33648fbc80c8aa3d0d544165a25d6cb759409f9a267dd3a72296f6e7", size = 109331, upload-time = "2026-11-30T18:20:07.724Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c3/3e/b96474031fdfd030116b99d3f25e206e81c42ed6b67e66f14bc5c56b2e68/par_cli_tts-0.7.0-py3-none-any.whl", hash = "sha256:8a3f47500cb14b2f7e2652945e887c92ef5552357fc2ff051fa6dd048e01a080", size = 109434, upload-time = "2026-11-20T17:30:50.722Z" },
+    { url = "https://files.pythonhosted.org/packages/ad/ce/c5c2e562ffbe47acac0a3ddf85488aa352398cdd595b5c19744dc8413717/par_cli_tts-0.7.1-py3-none-any.whl", hash = "sha256:1c4c44dcec1bf980c794b02a4b079beaa2549b6bf9b61b7a6ec2114a83cfd528", size = 109766, upload-time = "2026-11-30T18:20:06.255Z" },
 ]
 
 [[package]]
@@ -1752,7 +1752,7 @@ requires-dist = [
     { name = "httpx", extras = ["socks"], specifier = ">=0.28.1" },
     { name = "jinja2", specifier = ">=3.1.6" },
     { name = "openai", specifier = ">=3.57.0,<4" },
-    { name = "par-cli-tts", specifier = ">=0.7.0" },
+    { name = "par-cli-tts", specifier = ">=0.7.1" },
     { name = "par-textual-image", specifier = ">=0.1.0" },
     { name = "pillow", specifier = ">=13.0.0" },
     { name = "pydantic", specifier = ">=2.14.4" },
