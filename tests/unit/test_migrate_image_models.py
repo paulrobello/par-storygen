@@ -170,9 +170,7 @@ def test_existing_lock_refused(tmp_path: Path) -> None:
     assert lock.read_text() == "active"
 
 
-@pytest.mark.skipif(
-    sys.platform == "win32", reason="creating symlinks on Windows needs privileges"
-)
+@pytest.mark.skipif(sys.platform == "win32", reason="creating symlinks on Windows needs privileges")
 def test_symlink_refused(tmp_path: Path) -> None:
     path = tmp_path / "game.json"
     _write(path, {"image_config": _config()})

@@ -3018,7 +3018,9 @@ async def test_advance_prompt_at_hard_cap_demands_final_beat(
     """The beat prompt sent to the model at the cap orders a final beat."""
 
     class PromptSpy(FakeBeatAgent):
-        async def run(self, prompt: str, on_narration_delta: Any, raw_sink: Any = None) -> StoryBeat:
+        async def run(
+            self, prompt: str, on_narration_delta: Any, raw_sink: Any = None
+        ) -> StoryBeat:
             self.prompt = prompt  # pyright: ignore[reportAttributeAccessIssue]
             return await super().run(prompt, on_narration_delta, raw_sink)
 
